@@ -2,9 +2,11 @@
 
 import typer
 
+from conflux.dem.cli import app as dem_app
 from conflux.settings import ConfluxSettings
 
 app = typer.Typer(no_args_is_help=True, help="Lightweight tools for LAGUNE spatial research.")
+app.add_typer(dem_app, name="dem")
 
 
 @app.callback()

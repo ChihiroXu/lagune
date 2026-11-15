@@ -20,6 +20,11 @@ The value above is an example, not a required location. Do not commit machine-sp
   outputs/      Maps, tables, and other generated deliverables
 ```
 
+The implemented DEM workflow additionally writes machine-readable manifests under
+`manifests/assets/dem/` and `manifests/runs/dem/`. See the Chinese
+[CONFLUX DEM data-management guide](conflux-dem.md) for the precise layout and
+the distinction between local inventory and globally known tiles.
+
 Keep the research catalog in INSIGHTS limited to metadata and references; it should not embed bulk spatial data. Record source attribution, acquisition details, applicable licenses or restrictions, transformations, and links between research records and generated outputs.
 
 ## Git policy
